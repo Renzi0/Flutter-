@@ -1,0 +1,44 @@
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text("Sample Image Example"),
+          backgroundColor: Colors.blue,
+        ),
+        body: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Text("This is a sample image"),
+
+              // First image from the internet
+              Image.network(
+                'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Big_%26_Small_Pumkins.JPG/1024px-Big_%26_Small_Pumkins.JPG',
+                width: 150,
+                height: 150,
+              ),
+
+              SizedBox(height: 20), // spacing
+
+              // Second image from the internet
+              Image.network(
+                'https://www.shutterstock.com/shutterstock/photos/2640759277/display_1500',
+                width: 150,
+                height: 150,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}.
